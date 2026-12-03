@@ -1,0 +1,93 @@
+{
+  "Actions": [
+    {
+      "UUID": "com.yandexmusic.streamdock.playpause",
+      "Name": "Пауза / Воспроизведение",
+      "Icon": "images/action_playpause.png",
+      "Tooltip": "Поставить на паузу или продолжить воспроизведение",
+      "PropertyInspectorPath": "pi/index.html",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": true,
+      "States": [
+        { "Image": "images/play.png", "Name": "Пауза" },
+        { "Image": "images/pause.png", "Name": "Играет" }
+      ]
+    },
+    {
+      "UUID": "com.yandexmusic.streamdock.next",
+      "Name": "Следующий трек",
+      "Icon": "images/action_next.png",
+      "Tooltip": "Переключить на следующий трек",
+      "PropertyInspectorPath": "pi/index.html",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": true,
+      "States": [{ "Image": "images/next.png" }]
+    },
+    {
+      "UUID": "com.yandexmusic.streamdock.previous",
+      "Name": "Предыдущий трек",
+      "Icon": "images/action_previous.png",
+      "Tooltip": "Переключить на предыдущий трек",
+      "PropertyInspectorPath": "pi/index.html",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": true,
+      "States": [{ "Image": "images/previous.png" }]
+    },
+    {
+      "UUID": "com.yandexmusic.streamdock.like",
+      "Name": "Нравится",
+      "Icon": "images/action_like.png",
+      "Tooltip": "Добавить текущий трек в «Мне нравится» (повторное нажатие — убрать)",
+      "PropertyInspectorPath": "pi/index.html",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": true,
+      "States": [
+        { "Image": "images/like_off.png", "Name": "Не в избранном" },
+        { "Image": "images/like_on.png", "Name": "В избранном" }
+      ]
+    },
+    {
+      "UUID": "com.yandexmusic.streamdock.dislike",
+      "Name": "Не нравится",
+      "Icon": "images/action_dislike.png",
+      "Tooltip": "Отметить трек «Не нравится» и переключить на следующий",
+      "PropertyInspectorPath": "pi/index.html",
+      "SupportedInMultiActions": true,
+      "UserTitleEnabled": true,
+      "States": [
+        { "Image": "images/dislike_off.png", "Name": "Нет" },
+        { "Image": "images/dislike_on.png", "Name": "Не нравится" }
+      ]
+    },
+    {
+      "UUID": "com.yandexmusic.streamdock.nowplaying",
+      "Name": "Сейчас играет",
+      "Icon": "images/action_nowplaying.png",
+      "Tooltip": "Обложка и название текущего трека. Нажатие — пауза/воспроизведение",
+      "PropertyInspectorPath": "pi/index.html",
+      "SupportedInMultiActions": false,
+      "UserTitleEnabled": false,
+      "States": [{ "Image": "images/nowplaying.png", "FontSize": "10", "TitleAlignment": "bottom" }]
+    }
+  ],
+  "SDKVersion": 1,
+  "Author": "sxcvio",
+  "Name": "Яндекс Музыка",
+  "Description": "Управление Яндекс Музыкой: пауза, переключение треков, «Нравится» и «Не нравится»",
+  "Icon": "images/plugin",
+  "Category": "Яндекс Музыка",
+  "CategoryIcon": "images/category",
+  "CodePathWin": "plugin/index.js",
+  "CodePathMac": "plugin/index.js",
+  "Version": "1.0.0",
+  "URL": "https://music.yandex.ru",
+  "OS": [
+    { "Platform": "windows", "MinimumVersion": "10" }
+  ],
+  "Software": {
+    "MinimumVersion": "3.10.188.226"
+  },
+  "Nodejs": {
+    "Version": "20"
+  }
+}

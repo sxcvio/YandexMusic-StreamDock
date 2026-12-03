@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <title>Яндекс Музыка</title>
+  <style>
+    body { margin: 0; padding: 8px 12px; font: 12px/1.4 "Segoe UI", sans-serif; color: #d8d8d8; background: transparent; }
+    .row { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+    .label { width: 90px; flex: none; color: #9a9a9a; }
+    .status { display: flex; align-items: center; gap: 6px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #d9534f; flex: none; }
+    .dot.on { background: #4caf50; }
+    button { background: #3a3a3a; color: #eee; border: 1px solid #555; border-radius: 4px; padding: 5px 10px; cursor: pointer; font: inherit; }
+    button:hover { background: #474747; }
+    .hint { color: #8a8a8a; font-size: 11px; margin: 4px 0 8px 98px; }
+    #info { color: #ffcc00; margin-left: 98px; min-height: 16px; }
+    .hidden { display: none; }
+    code { color: #ccc; }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <div class="label">Связь</div>
+    <div class="status"><span class="dot" id="dot"></span><span id="statusText">проверяю…</span></div>
+  </div>
+  <div class="row hidden" id="trackRow">
+    <div class="label">Сейчас</div>
+    <div id="track"></div>
+  </div>
+
+  <div id="setup" class="hidden">
+    <div class="hint">
+      Для «Нравится», «Не нравится», обложки и статуса Яндекс Музыка должна быть запущена с флагом
+      <code id="flag">--remote-debugging-port</code>. Пауза и переключение треков работают и без него (через медиа-клавиши).
+    </div>
+    <div class="row">
+      <div class="label"></div>
+      <button id="restart">Перезапустить Яндекс Музыку</button>
+    </div>
+    <div class="row">
+      <div class="label"></div>
+      <button id="shortcuts">Добавить флаг в ярлыки</button>
+    </div>
+    <div class="hint">Чтобы флаг был всегда — второй кнопкой он добавится в ярлыки на рабочем столе и в меню «Пуск».</div>
+  </div>
+
+  <div class="row hidden" id="optDislike">
+    <div class="label">После дизлайка</div>
+    <label><input type="checkbox" id="skipAfterDislike" checked /> переключать на следующий трек</label>
+  </div>
+  <div class="row hidden" id="optNowPlaying">
+    <div class="label">Подпись</div>
+    <label><input type="checkbox" id="showTitle" checked /> показывать название трека</label>
+  </div>
+
+  <div id="info"></div>
+
+  <script src="index.js"></script>
+</body>
+</html>

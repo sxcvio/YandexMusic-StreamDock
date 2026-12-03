@@ -1,0 +1,11 @@
+{
+  "name": "yandex-music-streamdock",
+  "author": "sxcvio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Yandex Music control plugin for StreamDock / fifine Control Deck",
+  "main": "plugin/index.js",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
